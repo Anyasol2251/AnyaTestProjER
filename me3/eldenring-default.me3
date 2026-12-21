@@ -1,0 +1,9 @@
+profileVersion = "v1"
+savefile = "My_Modded_Save.sl2"
+
+[[supports]]
+game = "eldenring"
+
+[[packages]]
+id = "../mod"
+path = "../mod"
